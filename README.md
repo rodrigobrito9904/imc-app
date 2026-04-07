@@ -21,3 +21,8 @@ mvn test
 
 Relatório em:
 target/site/jacoco/index.html
+
+<img width="886" height="462" alt="image" src="https://github.com/user-attachments/assets/cfd31990-c0c6-4457-ae7d-0e5f2b25d50c" />
+
+
+<img width="886" height="463" alt="image" src="https://github.com/user-attachments/assets/5987b2a4-6a32-47ae-a369-7bcf63e148f7" />
